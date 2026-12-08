@@ -1,1 +1,5 @@
 
+def Suite_arithmétic(U0,term_U):
+\\ r:raison de la suite
+    n = nb_term(termU)
+    r = U0 + nr
