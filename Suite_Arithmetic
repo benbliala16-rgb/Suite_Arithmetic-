@@ -1,5 +1,13 @@
+#choose the sequence problem type
+#1-find next sequence using common difference (d) and the actuel term(Un+1)
+def calculate(choice):
 
-def Suite_arithmétic(U0,term_U):
-\\ r:raison de la suite
-    n = nb_term(termU)
-    r = U0 + nr
+if choice == 1:
+        x = next_sequence(raison,term_U)
+        print(x)
+
+def next_sequence(raison,term_U):
+
+\\ raison:Common difference(raison de la suite) 
+    next = term_U*raison
+    return next
